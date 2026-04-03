@@ -1,0 +1,14 @@
+/home/gustavo/hexagonal-monitoring/src/main/java/com/example/Main.java
+/home/gustavo/hexagonal-monitoring/src/main/java/com/example/infrastructure/adapter/output/PostgresMedicionRepository.java
+/home/gustavo/hexagonal-monitoring/src/main/java/com/example/application/port/output/MedicionRepository.java
+/home/gustavo/hexagonal-monitoring/src/main/java/com/example/infrastructure/adapter/output/InMemoryMedicionRepository.java
+/home/gustavo/hexagonal-monitoring/src/main/java/com/example/infrastructure/adapter/input/MqttMedicionAdapter.java
+/home/gustavo/hexagonal-monitoring/src/main/java/com/example/application/port/input/RegistrarMedicionUseCase.java
+/home/gustavo/hexagonal-monitoring/src/main/java/com/example/application/usecase/RegistrarMedicionService.java
+/home/gustavo/hexagonal-monitoring/src/main/java/com/example/infrastructure/adapter/output/ConsoleNotificacionService.java
+/home/gustavo/hexagonal-monitoring/src/main/java/com/example/domain/model/Medicion.java
+/home/gustavo/hexagonal-monitoring/src/main/java/com/example/App.java
+/home/gustavo/hexagonal-monitoring/src/main/java/com/example/infrastructure/adapter/input/RestMedicionController.java
+/home/gustavo/hexagonal-monitoring/src/main/java/com/example/application/port/output/NotificacionService.java
+/home/gustavo/hexagonal-monitoring/src/main/java/com/example/application/port/input/ObtenerMedicionesUseCase.java
+/home/gustavo/hexagonal-monitoring/src/main/java/com/example/application/usecase/ObtenerMedicionesService.java

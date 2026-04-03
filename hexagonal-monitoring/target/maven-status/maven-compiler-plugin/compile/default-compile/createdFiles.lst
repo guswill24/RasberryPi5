@@ -1,0 +1,15 @@
+com/example/application/port/output/NotificacionService.class
+com/example/App.class
+com/example/infrastructure/adapter/input/RestMedicionController.class
+com/example/application/port/output/MedicionRepository.class
+com/example/infrastructure/adapter/output/ConsoleNotificacionService.class
+com/example/infrastructure/adapter/input/MqttMedicionAdapter$1.class
+com/example/infrastructure/adapter/input/MqttMedicionAdapter.class
+com/example/domain/model/Medicion.class
+com/example/infrastructure/adapter/output/PostgresMedicionRepository.class
+com/example/infrastructure/adapter/output/InMemoryMedicionRepository.class
+com/example/application/usecase/ObtenerMedicionesService.class
+com/example/application/port/input/ObtenerMedicionesUseCase.class
+com/example/Main.class
+com/example/application/usecase/RegistrarMedicionService.class
+com/example/application/port/input/RegistrarMedicionUseCase.class
