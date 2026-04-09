@@ -1,7 +1,3 @@
-Aquí tienes un **README profesional y bien estructurado** basado en tu contenido:
-
----
-
 # 🧩 Arquitectura Hexagonal - Ports and Adapters
 
 Este proyecto implementa el patrón de **Arquitectura Hexagonal (Ports and Adapters)**, permitiendo una separación clara entre la lógica de negocio y las interfaces externas como IoT, mensajería y frontend.
